@@ -1,0 +1,129 @@
+*{
+    margin: 0 ;
+    padding: 0 ;
+}
+
+header{
+border: 2px solid black;
+text-align: center;
+width: 1200px;
+height: 110px;
+margin: 0 auto;
+margin-top: 10px;
+border-radius: 2px;
+}
+
+.logo{
+height: 30px;
+width: 1200px;
+margin-bottom: 50px;
+}
+
+ul{
+list-style: none;
+margin: 0 auto;
+text-align: center;
+margin-top: 40px;
+}
+
+li{
+display: inline;
+margin: 20px;
+}
+
+main{
+width: 1200px;
+height: 400px;
+border-radius: 2px;
+border-style: solid;
+border-color: blue;
+margin: 0 auto;
+background-color: blanchedalmond;
+}
+
+.caja{
+float: left;
+background-color: pink;
+height: 300px;
+width: 300px;
+margin-left: 200px;
+margin-top: 50px;
+}
+.caja:hover{
+background-color: red;
+}
+
+h2{
+text-align: center;
+padding-top: 130px;
+}
+
+.caja1{
+float: left;
+background-color: pink;
+height: 300px;
+width: 300px;
+margin-left: 200px;
+overflow: scroll; 
+margin-top: 50px;
+}
+
+.caja1:hover{
+    background-color: red;
+}
+
+section{
+border-style: solid;
+border-color: orange;
+height: 400px;
+width: 1200px;
+margin: 0 auto;
+border-radius: 2px;
+}
+
+.imagenes{
+float: left;
+height:150px ;
+width:300px;
+border-style: solid;
+border-color: gray;
+margin-left: 70px;
+margin-top: 30px;
+border-radius: 2px;
+}
+
+.caja2{
+border: 2px solid pink;
+height: 30px;
+width: 1000px; 
+overflow: scroll;
+margin: 0 auto;
+margin-top: 10px;
+}
+
+p{
+    padding: 5px;
+    text-align: center;
+    font-size: 15px;  
+}
+
+footer{
+border-color: black;
+border-style: solid;
+width: 1200px;
+height: 60px;
+margin: 0 auto;
+margin-bottom: 80px;
+border-radius: 2px;
+}
+
+a:link{
+color: green;
+}
+a:visited{
+color: red;
+}
+
+a:active{
+color: yellow;
+}
